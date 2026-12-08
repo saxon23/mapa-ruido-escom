@@ -1,0 +1,864 @@
+{
+ "meta": {
+  "titulo": "Ruido percibido y concentración en la ESCOM",
+  "fuente": "Encuesta en Google Forms (escala Likert 1-5) aplicada a estudiantes de la ESCOM",
+  "fecha_inicio": "2026-11-30",
+  "fecha_fin": "2026-12-02",
+  "n_total": 200,
+  "alpha": 0.05,
+  "escala": "Ruido_X y Concentracion_Y: suma de 4 reactivos (1-5), rango 4-20",
+  "niveles": {
+   "Bajo": [
+    4,
+    9
+   ],
+   "Medio": [
+    10,
+    14
+   ],
+   "Alto": [
+    15,
+    20
+   ]
+  },
+  "regla_semaforo": {
+   "rojo": "Ruido medio en nivel Alto (15-20) o concentración media en nivel Bajo (4-9)",
+   "verde": "Ruido medio en nivel Bajo (4-9) y concentración media en nivel Alto (15-20)",
+   "amarillo": "Cualquier otra combinación"
+  },
+  "cronbach": {
+   "ruido": 0.946607,
+   "concentracion": 0.955744
+  },
+  "generado_por": "analisis_estadistico.py",
+  "mapa": {
+   "archivo": "mapa_escom.webp",
+   "ancho": 1295,
+   "alto": 524
+  }
+ },
+ "zonas": {
+  "cafeteria": {
+   "nombre": "Cafetería",
+   "grupos": {
+    "todos": {
+     "n": 68,
+     "ruido": {
+      "media": 16.691176,
+      "s": 1.846799,
+      "ee": 0.223957,
+      "min": 12.0,
+      "max": 20.0,
+      "ic95": [
+       16.244156,
+       17.138197
+      ],
+      "ic99": [
+       16.097416,
+       17.284936
+      ],
+      "nivel": "Alto"
+     },
+     "concentracion": {
+      "media": 7.25,
+      "s": 1.903453,
+      "ee": 0.230828,
+      "min": 5.0,
+      "max": 13.0,
+      "ic95": [
+       6.789266,
+       7.710734
+      ],
+      "ic99": [
+       6.638025,
+       7.861975
+      ],
+      "nivel": "Bajo"
+     },
+     "niveles_ruido": {
+      "Bajo": 0.0,
+      "Medio": 0.147059,
+      "Alto": 0.852941
+     },
+     "niveles_concentracion": {
+      "Bajo": 0.823529,
+      "Medio": 0.176471,
+      "Alto": 0.0
+     },
+     "ruido_alto": {
+      "k": 58,
+      "n": 68,
+      "p": 0.852941,
+      "ic95": [
+       0.768763,
+       0.937119
+      ],
+      "ic_valido": true,
+      "prueba_mayor_50": {
+       "z": 5.820855,
+       "p_valor": 2.92737e-09,
+       "z_critico": 1.644854,
+       "rechaza_h0": true
+      }
+     },
+     "concentracion_baja": {
+      "k": 56,
+      "n": 68,
+      "p": 0.823529,
+      "ic95": [
+       0.732921,
+       0.914138
+      ],
+      "ic_valido": true,
+      "prueba_mayor_50": {
+       "z": 5.335784,
+       "p_valor": 4.75664e-08,
+       "z_critico": 1.644854,
+       "rechaza_h0": true
+      }
+     },
+     "pearson": {
+      "r": -0.750452,
+      "r2": 0.563178,
+      "p_valor": 1.73954e-13
+     },
+     "semaforo": "rojo"
+    },
+    "matutino": {
+     "n": 33,
+     "ruido": {
+      "media": 15.969697,
+      "s": 1.648576,
+      "ee": 0.28698,
+      "min": 12.0,
+      "max": 19.0,
+      "ic95": [
+       15.385137,
+       16.554257
+      ],
+      "ic99": [
+       15.183807,
+       16.755587
+      ],
+      "nivel": "Alto"
+     },
+     "concentracion": {
+      "media": 7.393939,
+      "s": 2.060634,
+      "ee": 0.35871,
+      "min": 5.0,
+      "max": 13.0,
+      "ic95": [
+       6.66327,
+       8.124608
+      ],
+      "ic99": [
+       6.411618,
+       8.376261
+      ],
+      "nivel": "Bajo"
+     },
+     "niveles_ruido": {
+      "Bajo": 0.0,
+      "Medio": 0.181818,
+      "Alto": 0.818182
+     },
+     "niveles_concentracion": {
+      "Bajo": 0.787879,
+      "Medio": 0.212121,
+      "Alto": 0.0
+     },
+     "ruido_alto": {
+      "k": 27,
+      "n": 33,
+      "p": 0.818182,
+      "ic95": [
+       0.686588,
+       0.949775
+      ],
+      "ic_valido": true,
+      "prueba_mayor_50": {
+       "z": 3.655631,
+       "p_valor": 0.000128,
+       "z_critico": 1.644854,
+       "rechaza_h0": true
+      }
+     },
+     "concentracion_baja": {
+      "k": 26,
+      "n": 33,
+      "p": 0.787879,
+      "ic95": [
+       0.648398,
+       0.927359
+      ],
+      "ic_valido": true,
+      "prueba_mayor_50": {
+       "z": 3.307475,
+       "p_valor": 0.000471,
+       "z_critico": 1.644854,
+       "rechaza_h0": true
+      }
+     },
+     "pearson": {
+      "r": -0.750693,
+      "r2": 0.563541,
+      "p_valor": 4.86115e-07
+     },
+     "semaforo": "rojo"
+    },
+    "vespertino": {
+     "n": 35,
+     "ruido": {
+      "media": 17.371429,
+      "s": 1.78368,
+      "ee": 0.301497,
+      "min": 14.0,
+      "max": 20.0,
+      "ic95": [
+       16.758713,
+       17.984144
+      ],
+      "ic99": [
+       16.548826,
+       18.194031
+      ],
+      "nivel": "Alto"
+     },
+     "concentracion": {
+      "media": 7.114286,
+      "s": 1.761874,
+      "ee": 0.297811,
+      "min": 5.0,
+      "max": 11.0,
+      "ic95": [
+       6.509061,
+       7.719511
+      ],
+      "ic99": [
+       6.301739,
+       7.926832
+      ],
+      "nivel": "Bajo"
+     },
+     "niveles_ruido": {
+      "Bajo": 0.0,
+      "Medio": 0.114286,
+      "Alto": 0.885714
+     },
+     "niveles_concentracion": {
+      "Bajo": 0.857143,
+      "Medio": 0.142857,
+      "Alto": 0.0
+     },
+     "ruido_alto": {
+      "k": 31,
+      "n": 35,
+      "p": 0.885714,
+      "ic95": null,
+      "ic_valido": false,
+      "prueba_mayor_50": {
+       "z": 4.563833,
+       "p_valor": 2.5114e-06,
+       "z_critico": 1.644854,
+       "rechaza_h0": true
+      }
+     },
+     "concentracion_baja": {
+      "k": 30,
+      "n": 35,
+      "p": 0.857143,
+      "ic95": [
+       0.741214,
+       0.973072
+      ],
+      "ic_valido": true,
+      "prueba_mayor_50": {
+       "z": 4.225771,
+       "p_valor": 1.19062e-05,
+       "z_critico": 1.644854,
+       "rechaza_h0": true
+      }
+     },
+     "pearson": {
+      "r": -0.828138,
+      "r2": 0.685812,
+      "p_valor": 8.30626e-10
+     },
+     "semaforo": "rojo"
+    }
+   }
+  },
+  "biblioteca": {
+   "nombre": "Biblioteca",
+   "grupos": {
+    "todos": {
+     "n": 66,
+     "ruido": {
+      "media": 7.090909,
+      "s": 1.98244,
+      "ee": 0.244022,
+      "min": 4.0,
+      "max": 13.0,
+      "ic95": [
+       6.603564,
+       7.578254
+      ],
+      "ic99": [
+       6.443372,
+       7.738446
+      ],
+      "nivel": "Bajo"
+     },
+     "concentracion": {
+      "media": 17.409091,
+      "s": 2.126588,
+      "ee": 0.261765,
+      "min": 10.0,
+      "max": 20.0,
+      "ic95": [
+       16.88631,
+       17.931872
+      ],
+      "ic99": [
+       16.71447,
+       18.103711
+      ],
+      "nivel": "Alto"
+     },
+     "niveles_ruido": {
+      "Bajo": 0.924242,
+      "Medio": 0.075758,
+      "Alto": 0.0
+     },
+     "niveles_concentracion": {
+      "Bajo": 0.0,
+      "Medio": 0.106061,
+      "Alto": 0.893939
+     },
+     "ruido_alto": {
+      "k": 0,
+      "n": 66,
+      "p": 0.0,
+      "ic95": null,
+      "ic_valido": false,
+      "prueba_mayor_50": {
+       "z": -8.124038,
+       "p_valor": 1.0,
+       "z_critico": 1.644854,
+       "rechaza_h0": false
+      }
+     },
+     "concentracion_baja": {
+      "k": 0,
+      "n": 66,
+      "p": 0.0,
+      "ic95": null,
+      "ic_valido": false,
+      "prueba_mayor_50": {
+       "z": -8.124038,
+       "p_valor": 1.0,
+       "z_critico": 1.644854,
+       "rechaza_h0": false
+      }
+     },
+     "pearson": {
+      "r": -0.830037,
+      "r2": 0.688962,
+      "p_valor": 7.00087e-18
+     },
+     "semaforo": "verde"
+    },
+    "matutino": {
+     "n": 35,
+     "ruido": {
+      "media": 6.714286,
+      "s": 1.871951,
+      "ee": 0.316418,
+      "min": 4.0,
+      "max": 11.0,
+      "ic95": [
+       6.071248,
+       7.357323
+      ],
+      "ic99": [
+       5.850974,
+       7.577597
+      ],
+      "nivel": "Bajo"
+     },
+     "concentracion": {
+      "media": 17.571429,
+      "s": 1.883141,
+      "ee": 0.318309,
+      "min": 13.0,
+      "max": 20.0,
+      "ic95": [
+       16.924547,
+       18.21831
+      ],
+      "ic99": [
+       16.702956,
+       18.439901
+      ],
+      "nivel": "Alto"
+     },
+     "niveles_ruido": {
+      "Bajo": 0.942857,
+      "Medio": 0.057143,
+      "Alto": 0.0
+     },
+     "niveles_concentracion": {
+      "Bajo": 0.0,
+      "Medio": 0.057143,
+      "Alto": 0.942857
+     },
+     "ruido_alto": {
+      "k": 0,
+      "n": 35,
+      "p": 0.0,
+      "ic95": null,
+      "ic_valido": false,
+      "prueba_mayor_50": {
+       "z": -5.91608,
+       "p_valor": 1.0,
+       "z_critico": 1.644854,
+       "rechaza_h0": false
+      }
+     },
+     "concentracion_baja": {
+      "k": 0,
+      "n": 35,
+      "p": 0.0,
+      "ic95": null,
+      "ic_valido": false,
+      "prueba_mayor_50": {
+       "z": -5.91608,
+       "p_valor": 1.0,
+       "z_critico": 1.644854,
+       "rechaza_h0": false
+      }
+     },
+     "pearson": {
+      "r": -0.803352,
+      "r2": 0.645374,
+      "p_valor": 6.29685e-09
+     },
+     "semaforo": "verde"
+    },
+    "vespertino": {
+     "n": 31,
+     "ruido": {
+      "media": 7.516129,
+      "s": 2.04729,
+      "ee": 0.367704,
+      "min": 4.0,
+      "max": 13.0,
+      "ic95": [
+       6.765177,
+       8.267081
+      ],
+      "ic99": [
+       6.504944,
+       8.527314
+      ],
+      "nivel": "Bajo"
+     },
+     "concentracion": {
+      "media": 17.225806,
+      "s": 2.390393,
+      "ee": 0.429327,
+      "min": 10.0,
+      "max": 20.0,
+      "ic95": [
+       16.349003,
+       18.10261
+      ],
+      "ic99": [
+       16.045158,
+       18.406455
+      ],
+      "nivel": "Alto"
+     },
+     "niveles_ruido": {
+      "Bajo": 0.903226,
+      "Medio": 0.096774,
+      "Alto": 0.0
+     },
+     "niveles_concentracion": {
+      "Bajo": 0.0,
+      "Medio": 0.16129,
+      "Alto": 0.83871
+     },
+     "ruido_alto": {
+      "k": 0,
+      "n": 31,
+      "p": 0.0,
+      "ic95": null,
+      "ic_valido": false,
+      "prueba_mayor_50": {
+       "z": -5.567764,
+       "p_valor": 1.0,
+       "z_critico": 1.644854,
+       "rechaza_h0": false
+      }
+     },
+     "concentracion_baja": {
+      "k": 0,
+      "n": 31,
+      "p": 0.0,
+      "ic95": null,
+      "ic_valido": false,
+      "prueba_mayor_50": {
+       "z": -5.567764,
+       "p_valor": 1.0,
+       "z_critico": 1.644854,
+       "rechaza_h0": false
+      }
+     },
+     "pearson": {
+      "r": -0.862398,
+      "r2": 0.743731,
+      "p_valor": 4.49441e-10
+     },
+     "semaforo": "verde"
+    }
+   }
+  },
+  "salones": {
+   "nombre": "Salón de clases",
+   "grupos": {
+    "todos": {
+     "n": 66,
+     "ruido": {
+      "media": 12.166667,
+      "s": 2.680892,
+      "ee": 0.329995,
+      "min": 6.0,
+      "max": 18.0,
+      "ic95": [
+       11.507621,
+       12.825712
+      ],
+      "ic99": [
+       11.290991,
+       13.042343
+      ],
+      "nivel": "Medio"
+     },
+     "concentracion": {
+      "media": 13.393939,
+      "s": 2.547269,
+      "ee": 0.313547,
+      "min": 8.0,
+      "max": 20.0,
+      "ic95": [
+       12.767743,
+       14.020136
+      ],
+      "ic99": [
+       12.561909,
+       14.225969
+      ],
+      "nivel": "Medio"
+     },
+     "niveles_ruido": {
+      "Bajo": 0.136364,
+      "Medio": 0.621212,
+      "Alto": 0.242424
+     },
+     "niveles_concentracion": {
+      "Bajo": 0.090909,
+      "Medio": 0.590909,
+      "Alto": 0.318182
+     },
+     "ruido_alto": {
+      "k": 16,
+      "n": 66,
+      "p": 0.242424,
+      "ic95": [
+       0.139035,
+       0.345814
+      ],
+      "ic_valido": true,
+      "prueba_mayor_50": {
+       "z": -4.185111,
+       "p_valor": 0.999986,
+       "z_critico": 1.644854,
+       "rechaza_h0": false
+      }
+     },
+     "concentracion_baja": {
+      "k": 6,
+      "n": 66,
+      "p": 0.090909,
+      "ic95": [
+       0.021553,
+       0.160265
+      ],
+      "ic_valido": true,
+      "prueba_mayor_50": {
+       "z": -6.646941,
+       "p_valor": 1.0,
+       "z_critico": 1.644854,
+       "rechaza_h0": false
+      }
+     },
+     "pearson": {
+      "r": -0.816283,
+      "r2": 0.666318,
+      "p_valor": 6.74072e-17
+     },
+     "semaforo": "amarillo"
+    },
+    "matutino": {
+     "n": 37,
+     "ruido": {
+      "media": 11.810811,
+      "s": 2.644048,
+      "ee": 0.434679,
+      "min": 6.0,
+      "max": 16.0,
+      "ic95": [
+       10.929241,
+       12.69238
+      ],
+      "ic99": [
+       10.628708,
+       12.992913
+      ],
+      "nivel": "Medio"
+     },
+     "concentracion": {
+      "media": 13.675676,
+      "s": 2.517208,
+      "ee": 0.413826,
+      "min": 9.0,
+      "max": 20.0,
+      "ic95": [
+       12.836397,
+       14.514955
+      ],
+      "ic99": [
+       12.550281,
+       14.80107
+      ],
+      "nivel": "Medio"
+     },
+     "niveles_ruido": {
+      "Bajo": 0.189189,
+      "Medio": 0.567568,
+      "Alto": 0.243243
+     },
+     "niveles_concentracion": {
+      "Bajo": 0.081081,
+      "Medio": 0.621622,
+      "Alto": 0.297297
+     },
+     "ruido_alto": {
+      "k": 9,
+      "n": 37,
+      "p": 0.243243,
+      "ic95": [
+       0.104999,
+       0.381487
+      ],
+      "ic_valido": true,
+      "prueba_mayor_50": {
+       "z": -3.123581,
+       "p_valor": 0.999107,
+       "z_critico": 1.644854,
+       "rechaza_h0": false
+      }
+     },
+     "concentracion_baja": {
+      "k": 3,
+      "n": 37,
+      "p": 0.081081,
+      "ic95": null,
+      "ic_valido": false,
+      "prueba_mayor_50": {
+       "z": -5.096369,
+       "p_valor": 1.0,
+       "z_critico": 1.644854,
+       "rechaza_h0": false
+      }
+     },
+     "pearson": {
+      "r": -0.794109,
+      "r2": 0.630609,
+      "p_valor": 4.48029e-09
+     },
+     "semaforo": "amarillo"
+    },
+    "vespertino": {
+     "n": 29,
+     "ruido": {
+      "media": 12.62069,
+      "s": 2.704676,
+      "ee": 0.502246,
+      "min": 8.0,
+      "max": 18.0,
+      "ic95": [
+       11.591886,
+       13.649493
+      ],
+      "ic99": [
+       11.232853,
+       14.008526
+      ],
+      "nivel": "Medio"
+     },
+     "concentracion": {
+      "media": 13.034483,
+      "s": 2.584055,
+      "ee": 0.479847,
+      "min": 8.0,
+      "max": 17.0,
+      "ic95": [
+       12.051561,
+       14.017405
+      ],
+      "ic99": [
+       11.70854,
+       14.360426
+      ],
+      "nivel": "Medio"
+     },
+     "niveles_ruido": {
+      "Bajo": 0.068966,
+      "Medio": 0.689655,
+      "Alto": 0.241379
+     },
+     "niveles_concentracion": {
+      "Bajo": 0.103448,
+      "Medio": 0.551724,
+      "Alto": 0.344828
+     },
+     "ruido_alto": {
+      "k": 7,
+      "n": 29,
+      "p": 0.241379,
+      "ic95": [
+       0.085635,
+       0.397123
+      ],
+      "ic_valido": true,
+      "prueba_mayor_50": {
+       "z": -2.78543,
+       "p_valor": 0.997327,
+       "z_critico": 1.644854,
+       "rechaza_h0": false
+      }
+     },
+     "concentracion_baja": {
+      "k": 3,
+      "n": 29,
+      "p": 0.103448,
+      "ic95": null,
+      "ic_valido": false,
+      "prueba_mayor_50": {
+       "z": -4.270993,
+       "p_valor": 0.99999,
+       "z_critico": 1.644854,
+       "rechaza_h0": false
+      }
+     },
+     "pearson": {
+      "r": -0.83611,
+      "r2": 0.699079,
+      "p_valor": 1.63244e-08
+     },
+     "semaforo": "amarillo"
+    }
+   }
+  }
+ },
+ "global": {
+  "pearson": {
+   "r": -0.946377,
+   "r2": 0.89563,
+   "p_valor": 4.12863e-99,
+   "recta": {
+    "b0": 24.609257,
+    "b1": -0.995782
+   }
+  },
+  "spearman": {
+   "rho": -0.947197,
+   "p_valor": 9.36305e-100
+  },
+  "independencia_chi2": {
+   "chi2": 215.645367,
+   "gl": 4,
+   "p_valor": 1.62152e-45
+  },
+  "conjunta": {
+   "niveles": [
+    "Bajo",
+    "Medio",
+    "Alto"
+   ],
+   "filas": "Ruido X",
+   "columnas": "Concentración Y",
+   "conteos": [
+    [
+     0,
+     4,
+     66
+    ],
+    [
+     4,
+     39,
+     13
+    ],
+    [
+     58,
+     15,
+     1
+    ]
+   ],
+   "f": [
+    [
+     0.0,
+     0.02,
+     0.33
+    ],
+    [
+     0.02,
+     0.195,
+     0.065
+    ],
+    [
+     0.29,
+     0.075,
+     0.005
+    ]
+   ],
+   "g": [
+    0.35,
+    0.28,
+    0.37
+   ],
+   "h": [
+    0.31,
+    0.29,
+    0.4
+   ]
+  },
+  "p_conc_baja_dado_ruido_alto": 0.783784,
+  "p_conc_alta_dado_ruido_bajo": 0.942857,
+  "cafeteria_vs_biblioteca": {
+   "ruido": {
+    "t": 29.015859,
+    "gl": 132,
+    "p_valor": 1.93313e-59
+   },
+   "concentracion": {
+    "t": -29.15736,
+    "gl": 132,
+    "p_valor": 1.1085e-59
+   }
+  }
+ }
+}
